@@ -5,7 +5,7 @@ import org.springframework.stereotype.Service;
 
 @Primary
 @Service
-public class GrettingServicePrimary implements GrettingService{
+public class GreetingServicePrimary implements GreetingService {
 
     @Override
     public String sayGreeting() {

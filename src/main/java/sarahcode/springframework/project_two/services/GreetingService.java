@@ -1,5 +1,5 @@
 package sarahcode.springframework.project_two.services;
 
-public interface GrettingService {
+public interface GreetingService {
     String sayGreeting();
 }

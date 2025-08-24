@@ -1,17 +1,20 @@
 package sarahcode.springframework.project_two.controllers;
 
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Controller;
-import sarahcode.springframework.project_two.services.GrettingService;
+import sarahcode.springframework.project_two.services.GreetingService;
 
 @Controller
 public class SetterInjectedController {
 
-    private GrettingService grettingService;
-
+    @Qualifier("setterGreetingBean")
     @Autowired
+    private GreetingService grettingService;
+
+
     public void setGrettingService(
-        GrettingService grettingService) {
+        GreetingService grettingService) {
         this.grettingService = grettingService;
     }
 

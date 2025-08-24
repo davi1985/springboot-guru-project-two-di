@@ -1,16 +1,16 @@
 package sarahcode.springframework.project_two.controllers;
 
 import org.springframework.stereotype.Controller;
-import sarahcode.springframework.project_two.services.GrettingService;
-import sarahcode.springframework.project_two.services.GrettingServiceImpl;
+import sarahcode.springframework.project_two.services.GreetingService;
+import sarahcode.springframework.project_two.services.GreetingServiceImpl;
 
 @Controller
 public class MyController {
 
-    private final GrettingService grettingService;
+    private final GreetingService grettingService;
 
     public MyController() {
-        this.grettingService = new GrettingServiceImpl();
+        this.grettingService = new GreetingServiceImpl();
     }
 
     public String sayHello() {
